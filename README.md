@@ -6,7 +6,7 @@
   <img src="assets/banner.gif" alt="Simon / SB — Build. Explore. Learn. Web, mobile and AI." width="1600">
 </picture>
 
-# Simon
+# Simon Bitton
 
 I build digital products across **web, mobile and AI**, with a focus on thoughtful design and a simpler user experience.
 
